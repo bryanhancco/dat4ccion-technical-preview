@@ -1,0 +1,10 @@
+langchain
+langchain-text-splitters
+langchain-community
+pypdf
+chromadb
+langchain[openai]
+python-dotenv
+fastapi
+uvicorn
+python-multipart
